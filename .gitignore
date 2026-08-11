@@ -1,0 +1,21 @@
+# IDE
+.idea/
+backend/.idea/
+*.iml
+.vscode/
+
+# Java / Maven
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+.npm-cache/
+
+# Local secrets and runtime data
+.env
+*.local
+logs/
+backend-run*.log
