@@ -1,7 +1,5 @@
 # Link Duel
 
-1v1 在线对战连连看。当前阶段使用本机 MySQL 和 Redis，Docker Compose 会在核心功能完成并验证通过后再加入。
-
 ## 目录
 
 - `backend/`：Spring Boot 3 + Java 17+ 后端
